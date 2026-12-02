@@ -1,0 +1,26 @@
+# Build output of this project's own CMake flow.
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+build
+# get_source.py checks the AOSP trees out here; they are gigabytes and re-fetchable.
+src
+host-tools
+
+# Python bytecode from the helper scripts.
+__pycache__/
+*.pyc
+
+# 太墟本地续跑档：本地工作文件，不进仓库、不进发布包。
+# 同时写在 .git/info/exclude 里做双保险（那个文件不入库，沙箱重建会丢）。
+AGENTS.md
+Progress.md
+HookPoints.md
+.taixu-project.properties
+.taixu-outputs/
